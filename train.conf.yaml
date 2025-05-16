@@ -1,0 +1,130 @@
+default:
+  pt_lr: 0.001
+  pt_wd: 0.0
+  pt_epoch: 200
+  patience: 20
+  pt_drop: 0.0
+  hid_dim: 32
+  conv_norm: none  # none, batch, layer
+  feat_trans: no  # no, l1, l2, bt, row conv_normalized features
+  K: 3 # polynomial filter order
+  one_hop: True
+  dual_disc: False  # True: two discriminators for low- and high- filters, respectively
+  activation: PReLU  # ReLU, ELU, PReLU, Tanh, Identity, ...
+  last_activate: True
+  ft_lr: 0.01
+  ft_wd: 0.0001
+  ft_epoch: 500
+  ft_drop: 0.0
+  bias: rand
+  target_p: [0.5, 0.5]  # [p_a, p_n]
+
+reddit:
+  pt_epoch: 500
+  pt_lr: 0.0001
+  pt_wd: 0.000
+  hid_dim: 32
+  activation: PReLU
+  conv_norm: batch
+  feat_trans: no
+  ft_wd: 0.0001
+  target_p: [0.6, 0.9]
+
+weibo:
+  pt_epoch: 300
+  pt_lr: 0.001
+  pt_wd: 0.0001
+  hid_dim: 32
+  activation: ELU
+  conv_norm: batch
+  feat_trans: l2
+  ft_wd: 0.0001
+  target_p: [1., 1.]
+
+amazon:
+  pt_epoch: 20
+  pt_lr: 0.001
+  pt_wd: 0.0001
+  K: 2
+  hid_dims: 32
+  activation: Identity
+  feat_trans: no
+  ft_wd: 0.01
+  target_p: [0.1, 0.9]
+
+yelp:
+  pt_epoch: 50
+  pt_lr: 0.001
+  pt_wd: 0.0001
+  hid_dims: 64
+  activation: Tanh
+  feat_trans: no
+  ft_wd: 0.01
+  target_p: [0.1, 0.9]
+
+tfinance:
+  pt_epoch: 100
+  pt_lr: 0.001
+  pt_wd: 0.0001
+  K: 2
+  hid_dim: 32
+  activation: Tanh
+  conv_norm: none
+  feat_trans: l1
+  ft_wd: 0.0001
+  target_p: [0.3, 1.0]
+
+elliptic:
+  pt_epoch: 100
+  pt_lr: 0.001
+  pt_wd: 0.0001
+  K: 2
+  hid_dims: 64
+  activation: Tanh
+  conv_norm: none
+  feat_trans: no
+  ft_wd: 0.0001
+  target_p: [0.4, 0.7]
+
+tolokers:
+  pt_epoch: 50
+  pt_lr: 0.001
+  pt_wd: 0.0001
+  hid_dims: 32
+  activation: ELU
+  feat_trans: no
+  ft_wd: 0.01
+  target_p: [0.4, 1.]
+
+questions:
+  pt_epoch: 200
+  pt_lr: 0.001
+  pt_wd: 0.0001
+  hid_dim: 32
+  activation: PReLU
+  conv_norm: batch
+  feat_trans: no
+  ft_wd: 0.01
+  target_p: [0., 1.]
+
+dgraphfin:
+  pt_epoch: 200
+  pt_lr: 0.001
+  pt_wd: 0.0001
+  hid_dims: 32
+  activation: ELU
+  conv_norm: none
+  feat_trans: l1
+  ft_wd: 0.01
+  target_p: [0.8, 1.]
+
+tsocial:
+  pt_epoch: 50
+  pt_lr: 0.001
+  pt_wd: 0.000
+  hid_dims: 32
+  activation: ELU
+  conv_norm: batch
+  feat_trans: l1
+  ft_wd: 0.0001
+  target_p: [0., 1.]
