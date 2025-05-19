@@ -48,8 +48,8 @@ class Evaluator4GAD:
             weights[y_train == 1] = weight
             target_p = classifier.target_p
             d_train = y_train.clone().float()
-            d_train[d_train == 1.] = target_p[0]
-            d_train[d_train == 0.] = target_p[1]
+            d_train[y_train == 1] = target_p[0]
+            d_train[y_train == 0] = target_p[1]
 
         best_val_score = {'AUROC': 0, 'AUPRC': 0, 'RecK': 0}
         with tqdm(total=self.num_epochs,
