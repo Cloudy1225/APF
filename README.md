@@ -4,7 +4,7 @@ This repository contains the official PyTorch implementation of:
 
 > **Towards Anomaly-Aware Pre-Training and Fine-Tuning for Graph Anomaly Detection**  
 > Yunhui Liu, Jiashun Cheng, Yiqing Lin, Qizhuo Xie, Jia Li, Fugee Tsung, Hongzhi Yin, Tao Zheng, Jianhua Zhao, Tieke He  
-> NJU & HKUST & THU & UQ
+> NJU & HKUST & THU & UQ  
 > *ICLR 2026*
 
 ---
@@ -182,3 +182,4 @@ This implementation builds upon:
 - [GADBench](https://github.com/squareRoot3/GADBench) - Benchmark and dataset splits
 - [UniGAD](https://github.com/lllyyq1121/UniGAD) - MRQSampler implementation
 - [PolyGCL](https://github.com/ChenJY-Count/PolyGCL) - Spectral filter parameterization
+
